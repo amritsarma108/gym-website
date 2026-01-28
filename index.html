@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Transform your body at Elite Fitness Gym. Personal training, group classes, and state-of-the-art equipment. Join our community today!">
+    <title>Elite Fitness Gym - Build Your Best Body | Local Gym</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-dumbbell"></i> ELITE FITNESS
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Programs</a></li>
+                <li><a href="#why-us">Why Us</a></li>
+                <li><a href="#trainers">Trainers</a></li>
+                <li><a href="#plans">Plans</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">BUILD YOUR BEST BODY</h1>
+                <p class="hero-subtitle">Professional Training. Modern Equipment. Supportive Community.</p>
+                <p class="hero-description">Transform your fitness journey with certified trainers and proven programs designed for real results.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="document.getElementById('plans').scrollIntoView({behavior: 'smooth'})">
+                        JOIN NOW
+                    </button>
+                    <button class="btn btn-secondary" onclick="contactWhatsApp('Hi! I\'d like to know more about Elite Fitness Gym.')">
+                        <i class="fab fa-whatsapp"></i> WHATSAPP US
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>ABOUT ELITE FITNESS GYM</h2>
+                    <p class="about-intro">Welcome to Elite Fitness Gym, where your transformation begins. We're more than just a gym—we're a community dedicated to helping you achieve your fitness goals and build the body of your dreams.</p>
+                    
+                    <div class="about-mission">
+                        <h3>OUR MISSION</h3>
+                        <p>To provide the highest quality fitness experience, combining certified professional guidance, state-of-the-art equipment, and a supportive community environment where every member feels valued and motivated.</p>
+                    </div>
+
+                    <div class="about-values">
+                        <h3>WHY WE'RE DIFFERENT</h3>
+                        <ul>
+                            <li><strong>Results-Driven:</strong> Proven programs that deliver real, measurable results</li>
+                            <li><strong>Expert Team:</strong> NASM and ACE certified trainers with 10+ years experience</li>
+                            <li><strong>Community Focus:</strong> Supportive environment where everyone belongs</li>
+                            <li><strong>Affordable Excellence:</strong> Premium facilities at accessible pricing</li>
+                        </ul>
+                    </div>
+
+                    <p class="about-experience"><strong>15+ Years of Transforming Lives</strong> | <strong>5000+ Active Members</strong> | <strong>98% Member Satisfaction</strong></p>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-image"></i>
+                        <p>Gym Interior Photo</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">OUR PROGRAMS</h2>
+            <p class="section-subtitle">Comprehensive fitness solutions for every goal</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>WEIGHT TRAINING</h3>
+                    <p>Build muscle and strength with access to premium equipment including free weights, machines, and specialized strength training areas.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>CARDIO TRAINING</h3>
+                    <p>Improve your cardiovascular health with modern treadmills, ellipticals, rowing machines, and bikes. Burn calories and build endurance.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>PERSONAL TRAINING</h3>
+                    <p>One-on-one coaching from certified trainers. Customized programs tailored to your specific goals and fitness level.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>FAT LOSS PROGRAMS</h3>
+                    <p>Science-backed fat loss programs combining exercise, nutrition guidance, and accountability coaching for guaranteed results.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>GROUP CLASSES</h3>
+                    <p>Energy-packed group fitness classes including HIIT, yoga, spinning, zumba, and bootcamp. Train with a supportive community.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <h3>NUTRITION COACHING</h3>
+                    <p>Expert nutritional guidance and meal planning. Learn to fuel your body right for optimal performance and results.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us" class="why-us">
+        <div class="container">
+            <h2 class="section-title">WHY CHOOSE ELITE FITNESS</h2>
+            <p class="section-subtitle">What sets us apart from other gyms</p>
+            
+            <div class="why-us-grid">
+                <div class="why-us-card">
+                    <div class="card-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>CERTIFIED TRAINERS</h3>
+                    <p>Our team holds NASM, ACE, and other internationally recognized certifications. Average 10+ years of professional experience.</p>
+                </div>
+                <div class="why-us-card">
+                    <div class="card-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>MODERN EQUIPMENT</h3>
+                    <p>Latest gym equipment and technology. Everything is well-maintained and regularly updated to ensure safety and effectiveness.</p>
+                </div>
+                <div class="why-us-card">
+                    <div class="card-icon">
+                        <i class="fas fa-sparkles"></i>
+                    </div>
+                    <h3>CLEAN ENVIRONMENT</h3>
+                    <p>Spotless facilities with rigorous cleaning protocols throughout the day. Your health and safety are our top priority.</p>
+                </div>
+                <div class="why-us-card">
+                    <div class="card-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>FLEXIBLE TIMING</h3>
+                    <p>Open early mornings to late evenings. Fit your fitness routine into your busy schedule with our flexible hours.</p>
+                </div>
+                <div class="why-us-card">
+                    <div class="card-icon">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <h3>AFFORDABLE PLANS</h3>
+                    <p>Premium quality at accessible prices. Flexible membership options to suit every budget without compromising quality.</p>
+                </div>
+                <div class="why-us-card">
+                    <div class="card-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>SUPPORTIVE COMMUNITY</h3>
+                    <p>Join a community of like-minded individuals. Our members motivate and support each other on their fitness journeys.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section id="trainers" class="trainers">
+        <div class="container">
+            <h2 class="section-title">MEET OUR EXPERT TRAINERS</h2>
+            <p class="section-subtitle">Certified professionals dedicated to your success</p>
+            <div class="trainers-grid">
+                <div class="trainer-card">
+                    <div class="trainer-image trainer-img-1">
+                        <span class="trainer-badge">STRENGTH SPECIALIST</span>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>JOHN MARSHALL</h3>
+                        <p class="trainer-role">Head Trainer | NASM-CPT</p>
+                        <p class="trainer-experience">12 years experience | 500+ clients transformed</p>
+                        <p class="trainer-bio">Specializes in strength building and muscle hypertrophy. International bodybuilding champion with proven results.</p>
+                        <div class="trainer-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> 4.9/5
+                        </div>
+                    </div>
+                </div>
+                <div class="trainer-card">
+                    <div class="trainer-image trainer-img-2">
+                        <span class="trainer-badge">FAT LOSS EXPERT</span>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>SARAH JOHNSON</h3>
+                        <p class="trainer-role">Weight Loss Coach | ACE-CPT</p>
+                        <p class="trainer-experience">10 years experience | 300+ success stories</p>
+                        <p class="trainer-bio">Expert in fat loss and metabolic conditioning. Certified nutritionist helping members achieve sustainable weight loss.</p>
+                        <div class="trainer-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> 4.95/5
+                        </div>
+                    </div>
+                </div>
+                <div class="trainer-card">
+                    <div class="trainer-image trainer-img-3">
+                        <span class="trainer-badge">FUNCTIONAL TRAINER</span>
+                    </div>
+                    <div class="trainer-info">
+                        <h3>MICHAEL CHEN</h3>
+                        <p class="trainer-role">Fitness Coach | CrossFit Level 2</p>
+                        <p class="trainer-experience">8 years experience | Expert in HIIT & conditioning</p>
+                        <p class="trainer-bio">Specializes in functional fitness and high-intensity training. Passionate about building strength and athletic performance.</p>
+                        <div class="trainer-rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> 4.9/5
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Plans Section -->
+    <section id="plans" class="membership">
+        <div class="container">
+            <h2 class="section-title">MEMBERSHIP PLANS</h2>
+            <p class="section-subtitle">Flexible plans designed for your fitness goals and budget</p>
+            <div class="plans-grid">
+                <div class="plan-card">
+                    <h3>STARTER</h3>
+                    <p class="plan-duration">Per Month</p>
+                    <div class="plan-price">$29</div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Unlimited gym access</li>
+                        <li><i class="fas fa-check"></i> All equipment & facilities</li>
+                        <li><i class="fas fa-check"></i> Locker & shower</li>
+                        <li><i class="fas fa-check"></i> Free fitness assessment</li>
+                        <li class="unavailable"><i class="fas fa-times"></i> Personal training sessions</li>
+                        <li class="unavailable"><i class="fas fa-times"></i> Group classes</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="contactWhatsApp('I\'m interested in the STARTER plan ($29/month)')">SELECT PLAN</button>
+                </div>
+                <div class="plan-card featured">
+                    <div class="plan-badge">MOST POPULAR</div>
+                    <h3>STANDARD</h3>
+                    <p class="plan-duration">Per Month</p>
+                    <div class="plan-price">$49</div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Unlimited gym access</li>
+                        <li><i class="fas fa-check"></i> All group classes included</li>
+                        <li><i class="fas fa-check"></i> 2 personal training sessions</li>
+                        <li><i class="fas fa-check"></i> Nutrition consultation</li>
+                        <li><i class="fas fa-check"></i> Monthly progress tracking</li>
+                        <li><i class="fas fa-check"></i> Member community access</li>
+                    </ul>
+                    <button class="btn btn-primary" onclick="contactWhatsApp('I\'m interested in the STANDARD plan ($49/month)')">GET STARTED</button>
+                </div>
+                <div class="plan-card">
+                    <h3>PREMIUM</h3>
+                    <p class="plan-duration">Per Month</p>
+                    <div class="plan-price">$99</div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Everything in Standard</li>
+                        <li><i class="fas fa-check"></i> Unlimited personal training</li>
+                        <li><i class="fas fa-check"></i> Priority class booking</li>
+                        <li><i class="fas fa-check"></i> Custom meal plans</li>
+                        <li><i class="fas fa-check"></i> Recovery services (sauna)</li>
+                        <li><i class="fas fa-check"></i> One-on-one coaching</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="contactWhatsApp('I\'m interested in the PREMIUM plan ($99/month)')">SELECT PLAN</button>
+                </div>
+            </div>
+            <p class="plan-note">💳 No hidden fees. Cancel anytime. First month 50% off for new members!</p>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">CLIENT SUCCESS STORIES</h2>
+            <p class="section-subtitle">Real transformations from real members</p>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar avatar-1">M</div>
+                        <div class="testimonial-info">
+                            <h4>Michael Rodriguez</h4>
+                            <p>Weight Loss Journey | 6 months</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"I lost 35 pounds in 6 months! The trainers here actually care about your progress. Sarah's nutrition coaching completely changed how I eat. Best investment I ever made for my health!"</p>
+                    <p class="testimonial-stats">Lost 35 lbs • Gained Confidence • Healthier Lifestyle</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar avatar-2">E</div>
+                        <div class="testimonial-info">
+                            <h4>Emily Patterson</h4>
+                            <p>Strength Building | 4 months</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"As a complete beginner, I was intimidated, but John made me feel welcome and confident from day one. Now I'm stronger than ever and actually enjoy working out. The community here is amazing!"</p>
+                    <p class="testimonial-stats">Benched 135 lbs • Gained Muscle • Built Confidence</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar avatar-3">J</div>
+                        <div class="testimonial-info">
+                            <h4>James Thompson</h4>
+                            <p>Overall Fitness | 5 months</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The trainers really understand what you want to achieve. The group classes keep me motivated, and the results speak for themselves. I've never felt better physically and mentally!"</p>
+                    <p class="testimonial-stats">Dropped Body Fat 12% • Increased Endurance • New Confidence</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>DON'T WAIT FOR MOTIVATION</h2>
+            <p>Your transformation starts TODAY. Join hundreds of members already achieving their fitness goals.</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary btn-large" onclick="document.getElementById('plans').scrollIntoView({behavior: 'smooth'})">
+                    EXPLORE MEMBERSHIP PLANS
+                </button>
+                <button class="btn btn-secondary btn-large" onclick="contactWhatsApp('I\'m ready to transform! Tell me more about Elite Fitness.')">
+                    <i class="fab fa-whatsapp"></i> START ON WHATSAPP
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">VISIT US TODAY</h2>
+            <p class="section-subtitle">Get in touch or stop by our facility</p>
+            <div class="contact-wrapper">
+                <div class="contact-left">
+                    <div class="contact-info-block">
+                        <h3>CONTACT INFORMATION</h3>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Address</h4>
+                                <p>123 Fitness Boulevard<br>Your City, ST 12345</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p><a href="tel:+1234567890">(123) 456-7890</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p><a href="mailto:info@elitefitness.com">info@elitefitness.com</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Opening Hours</h4>
+                                <p><strong>Monday - Friday:</strong> 5:00 AM - 11:00 PM<br>
+                                <strong>Saturday - Sunday:</strong> 6:00 AM - 10:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="map-placeholder">
+                        <i class="fas fa-map"></i>
+                        <p>Google Map Integration</p>
+                    </div>
+                </div>
+
+                <div class="contact-right">
+                    <h3>SEND US A MESSAGE</h3>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Your Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Tell us about your fitness goals..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">SEND MESSAGE</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Button -->
+    <a href="#" class="whatsapp-btn" id="whatsappBtn" onclick="contactWhatsApp('Hi! I\'d like more information about Elite Fitness Gym'); return false;" title="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>ELITE FITNESS GYM</h4>
+                    <p>Build Your Best Body with professional training, modern equipment, and a supportive community.</p>
+                    <div class="social-icons">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>QUICK LINKS</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Our Programs</a></li>
+                        <li><a href="#trainers">Our Trainers</a></li>
+                        <li><a href="#plans">Membership Plans</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>OPENING HOURS</h4>
+                    <p><strong>Mon - Fri:</strong> 5:00 AM - 11:00 PM<br>
+                    <strong>Sat - Sun:</strong> 6:00 AM - 10:00 PM</p>
+                    <p style="margin-top: 1rem;"><strong>Phone:</strong> <a href="tel:+1234567890">(123) 456-7890</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Elite Fitness Gym. All Rights Reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
